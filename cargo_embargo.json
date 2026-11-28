@@ -1,0 +1,21 @@
+{
+  "features": ["derive", "std"],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "workspace_excludes": [
+    "benchmarks",
+    "conformance",
+    "fuzz",
+    "prost-build",
+    "prost-types",
+    "protobuf",
+    "tests",
+    "tests-2015",
+    "tests-2018",
+    "tests-2024",
+    "tests-no-std",
+    "prost_path",
+    "reexported_prost",
+    "single_include"
+  ]
+}
